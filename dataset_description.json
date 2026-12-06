@@ -1,0 +1,36 @@
+{
+  "Name": "Resting-state EEG dataset and signal processing code for depressive symptom severity in untreated adults",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Masahiko Morita",
+    "Hiroto Konishi"
+  ],
+  "Acknowledgements": "The authors thank Yoshiharu Mukaiyama, Jinyu Liu, Yihui Shi, Keiichiro Ogura, and Ryuma Nakata for technical assistance with the EEG recordings.",
+  "HowToAcknowledge": "Please cite Morita & Konishi (2026, Nature Mental Health, https://doi.org/10.1038/s44220-026-00757-8) and the Figshare dataset release (https://doi.org/10.6084/m9.figshare.31867723).",
+  "Funding": [
+    "JSPS KAKENHI Grant Number 23K17457"
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki and was approved by the Research Ethics Committee of the Institute of Systems and Information Engineering, University of Tsukuba (approval number 2023R812). All participants provided written informed consent before participation."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.31867723",
+      "URL": "https://doi.org/10.6084/m9.figshare.31867723",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s44220-026-00757-8",
+    "https://doi.org/10.6084/m9.figshare.31867723"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework Emotiv EPOC X CSV to BrainVision BIDS curator",
+      "Description": "Converted de-identified 128 Hz 14-channel Emotiv EPOC X resting-state CSV recordings from Figshare 10.6084/m9.figshare.31867723 (v1) into IEEE_FLOAT_32 BrainVision BIDS-EEG."
+    }
+  ]
+}

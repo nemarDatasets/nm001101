@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	reference	sampling_frequency	description	status
+AF3	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X AF3 scalp electrode (extended 10-20)	good
+F7	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X F7 scalp electrode (extended 10-20)	good
+F3	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X F3 scalp electrode (extended 10-20)	good
+FC5	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X FC5 scalp electrode (extended 10-20)	good
+T7	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X T7 scalp electrode (extended 10-20)	good
+P7	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X P7 scalp electrode (extended 10-20)	good
+O1	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X O1 scalp electrode (extended 10-20)	good
+O2	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X O2 scalp electrode (extended 10-20)	good
+P8	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X P8 scalp electrode (extended 10-20)	good
+T8	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X T8 scalp electrode (extended 10-20)	good
+FC6	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X FC6 scalp electrode (extended 10-20)	good
+F4	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X F4 scalp electrode (extended 10-20)	good
+F8	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X F8 scalp electrode (extended 10-20)	good
+AF4	EEG	uV	0.2	45.0	CMS	128.0	Emotiv EPOC X AF4 scalp electrode (extended 10-20)	good

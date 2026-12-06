@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG conversion of Morita & Konishi (2026) Figshare 10.6084/m9.figshare.31867723 (Version 1, CC-BY-4.0): 276 untreated adults, 1,092 eyes-closed 128 Hz 14-channel Emotiv EPOC X resting-state EEG sessions (49.778212 h), with derivatives/neuralreport quality-control summary and Tsukuba REC 2023R812 ethics documentation.

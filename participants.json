@@ -1,0 +1,28 @@
+{
+  "participant_id": {
+    "Description": "Anonymized study-specific participant identifier matching upstream participants.tsv and data/<id>/ folders"
+  },
+  "species": {
+    "Description": "Binomial species name of the participant from the NCBI Taxonomy"
+  },
+  "age": {
+    "Description": "Participant age at enrollment",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Participant-reported biological sex",
+    "Levels": {
+      "m": "male",
+      "f": "female"
+    }
+  },
+  "nr_sessions": {
+    "Description": "Number of valid eyes-closed resting-state EEG sessions included for the participant (2, 3, or 4)"
+  },
+  "SDS": {
+    "Description": "Zung Self-Rating Depression Scale (SDS) total score (possible range 20-80; <40 low, 40-47 border, >=48 high symptom range in Morita & Konishi, 2026)"
+  },
+  "PHQ_9": {
+    "Description": "Patient Health Questionnaire-9 (PHQ-9) total score (possible range 0-27; upstream column PHQ-9)"
+  }
+}
