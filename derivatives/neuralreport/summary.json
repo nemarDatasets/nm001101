@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T19:32:43+00:00",
   "dataset_id": "nm001101",
-  "dataset_title": "Resting-state EEG dataset and signal processing code for depressive symptom severity in untreated adults",
+  "dataset_title": "Resting-state EEG recordings for depressive symptom severity in untreated adults",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

@@ -1,15 +1,15 @@
 {
-  "Name": "Resting-state EEG dataset and signal processing code for depressive symptom severity in untreated adults",
+  "Name": "Resting-state EEG recordings for depressive symptom severity in untreated adults",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Masahiko Morita",
     "Hiroto Konishi"
   ],
   "Acknowledgements": "The authors thank Yoshiharu Mukaiyama, Jinyu Liu, Yihui Shi, Keiichiro Ogura, and Ryuma Nakata for technical assistance with the EEG recordings.",
-  "HowToAcknowledge": "Please cite Morita & Konishi (2026, Nature Mental Health, https://doi.org/10.1038/s44220-026-00757-8) and the Figshare dataset release (https://doi.org/10.6084/m9.figshare.31867723).",
+  "HowToAcknowledge": "Please cite Morita & Konishi (2026, Nature Mental Health, https://doi.org/10.1038/s44220-026-00757-8) and the source Figshare release: Morita M, Konishi H (2026). \"Resting-state EEG dataset and signal processing code for depressive symptom severity in untreated adults\", Version 1, Figshare, https://doi.org/10.6084/m9.figshare.31867723.v1.",
   "Funding": [
     "JSPS KAKENHI Grant Number 23K17457"
   ],
@@ -18,14 +18,14 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.31867723",
-      "URL": "https://doi.org/10.6084/m9.figshare.31867723",
+      "DOI": "10.6084/m9.figshare.31867723.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.31867723.v1",
       "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s44220-026-00757-8",
-    "https://doi.org/10.6084/m9.figshare.31867723"
+    "https://doi.org/10.6084/m9.figshare.31867723.v1"
   ],
   "GeneratedBy": [
     {

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Resting-state EEG dataset and signal processing code for depressive symptom severity in untreated adults`.
+Automated signal quality and feasibility summary for `Resting-state EEG recordings for depressive symptom severity in untreated adults`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
