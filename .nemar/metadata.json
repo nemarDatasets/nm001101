@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG recordings for depressive symptom severity in untreated adults",
-  "description": "Eyes-closed resting-state EEG recordings from 276 medication-free, untreated adults in Japan, collected with a wireless 14-channel Emotiv EPOC X headset. Each participant completed up to four 2.5-minute sessions (1,092 valid sessions in total). The participant table includes self-reported depressive symptom scores (SDS and PHQ-9). The dataset supports research on EEG correlates of depressive symptom severity.",
-  "methods_description": "Eyes-closed resting-state EEG was recorded at the University of Tsukuba with a 14-channel Emotiv EPOC X headset (extended 10-20 montage). The headset samples internally at 2,048 Hz and downsamples in hardware to 128 Hz. Each participant completed four 2.5-minute sessions. Sessions failing Emotiv PRO contact-quality or duration criteria were excluded. The upstream CSV files were converted to BrainVision format in BIDS.",
+  "description": "This dataset contains eyes-closed resting-state EEG recordings from 276 medication-free, untreated adults in Japan. Each participant completed up to four 2.5-minute sessions recorded with a 14-channel Emotiv EPOC X headset at 128 Hz. Participant-level Zung SDS and PHQ-9 depressive symptom scores are included, to support studying EEG correlates of depressive symptom severity. The data are a BIDS-EEG conversion of a Figshare release accompanying a Nature Mental Health article.",
+  "methods_description": "Four 2.5-minute eyes-closed resting-state sessions were recorded per participant at the University of Tsukuba with a wireless 14-channel Emotiv EPOC X headset (extended 10-20 positions). The device sampled internally at 2048 Hz and downsampled in hardware to 128 Hz, with CMS/DRL referencing. Sessions failing Emotiv PRO contact-quality or duration criteria were excluded. The remaining recordings were converted from CSV to BrainVision format in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "Emotiv EPOC X"
     },
     {
-      "term": "PHQ-9"
+      "term": "consumer-grade wireless EEG"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4607770fb96d052b83948c4ba7ec613cb5deb3bebd3e4e348614b6bd2292b3ea"
+  "source_hash": "60637f152908b691e552e0c2a058f6277933f5f3a5fe714675a570611f25705d"
 }
