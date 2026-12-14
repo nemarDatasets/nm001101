@@ -32,5 +32,6 @@
       "Name": "nemar-digestion-framework Emotiv EPOC X CSV to BrainVision BIDS curator",
       "Description": "Converted de-identified 128 Hz 14-channel Emotiv EPOC X resting-state CSV recordings from Figshare 10.6084/m9.figshare.31867723 (v1) into IEEE_FLOAT_32 BrainVision BIDS-EEG."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001101"
 }
